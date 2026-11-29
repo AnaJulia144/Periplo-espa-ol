@@ -31,7 +31,9 @@
 - Libros de ACLingua 2–4 analizados y aplicados al reacomodo por meses (4 semanas nuevas y temas de México). **Libro 1 pendiente** (no se pudo leer).
 - **Kit de bienvenida:** parte 1 «¿Cómo se deletrea?» (pronunciación, 15 diapositivas) y parte 2 «Hola. Soy…» (ser, 5 diapositivas). Con pestaña Práctica (flashcards).
 
-**Siguiente paso:** que Anita revise las presentaciones del kit; luego la semana 1 (explicación con la fórmula de 6 pasos y sus diapositivas).
+**Nuevo (2026-11-28): el plan se va a meter en el molde de la cinta de Israel** (nivel = cinta de semanas · semana = ciudad · casilla = juego + banco · vocabulario cerrado · escalera de 5 peldaños). Ver CLAUDE.md, decisión del 2026-11-28. Copia del repo de Israel, solo para consultar: `Documents\GitHub\proyecto-periplo`.
+
+**Siguiente paso:** **1)** Las horas: cuántas horas reales por semana tiene el alumno (clase + práctica) y cuántas pide el A1 → eso dice cuántas semanas caben en el A1 y qué se va a la vuelta 2. **2)** Elegir la ruta de ciudades (propuesta: México). **3)** Meter la semana 1 en el molde como prueba (parte 1 = core, parte 2 = contraste, + reto; ~30 palabras; casillas por peldaño). Pendiente aparte: que Anita revise las presentaciones del kit.
 
 **Pendientes:**
 - [ ] Revisar las presentaciones del kit (Anita).
@@ -145,3 +147,4 @@ Ejemplo: "UNO – Semana 19 – Verbos en pasado". Se publica en el portal o se 
 - **2026-11-21** · (2, 3) Pestaña Práctica en el kit, lista para el juego de flashcards (falta el código de Gemini).
 - **2026-11-21** · (3) Flashcards migrado de Gemini y conectado al kit (países, nacionalidades y profesiones).
 - **2026-11-28** · (todos) Con Israel: regla nueva en CLAUDE.md (guardar en la bitácora y seguir en un chat nuevo para ahorrar créditos). Bitácora puesta al día.
+- **2026-11-28** · (1) Copia de solo consulta del repo de Israel. Leído su molde (cinta, ciudades, casillas, escalera, vocabulario cerrado). Decidido: el plan de Anita entra en ese molde, semana por semana. Siguiente: las horas del A1 y la ruta de ciudades.

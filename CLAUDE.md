@@ -78,7 +78,7 @@ Es el que usa Israel, para que él pueda ayudar si Anita se atora:
 
 Ver Periplo como **guía de ideas**, no para copiar. El sitio debe tener la personalidad de Anita (sus colores, su forma, su panel). Preguntarle qué le gusta.
 
-El repo de Israel es privado. Si necesito ver cómo resolvió algo, pedírselo a Anita para que se lo pida a Israel.
+El repo de Israel es privado, pero **Anita es colaboradora** y hay una copia local **solo para consultar** en `C:\Users\user\Documents\GitHub\proyecto-periplo` (bajada el 2026-11-28; el push está bloqueado a propósito). **Nunca escribir, hacer commit ni push ahí.** Para ponerla al día: `git pull` dentro de esa carpeta. Lectura base (en este orden): `CLAUDE.md`, `agenda/plan-decisiones.md`, `agenda/periplo-promesa.md`, `agenda/periplo-ruta.md`, `agenda/personajes.md`, `motores/README.md`, `periplo-cinta.js`.
 
 **Lo viejo — panel de maestra de Periplo (`index-es.html`, Anita ya lo usa):**
 - Carpetas por tipo de juego. Cada juego tiene un **dashboard** (editor que guarda en Firebase) y un **renderer** (pantalla de juego que lee el contenido por link `?id=...&uid=...`).
@@ -163,6 +163,8 @@ _(se irá llenando)_
 - 2026-11-21: Presentaciones: sin la etiqueta «Diapositiva N» en las diapositivas (sí queda en el panel); campo `emoji` por diapositiva (20 en el kit); el texto se achica solo (hasta 60 %) para que no salga la barra de desplazamiento. Colores y letras de las presentaciones: bloque comentado al inicio de `presentacion/index.html`.
 - 2026-11-21: Kit: «Países» y «Nacionalidades» separados (5 y 5). Pestaña **Práctica** en el kit (`KIT_BIENVENIDA.practica`): flashcards con las 19 palabras de Países + Nacionalidades + Profesiones y roles; el juego leerá las palabras de `datos/curso.js`, así que si cambia una palabra, cambia sola en el juego. **Falta el código del juego de flashcards de Gemini.**
 - 2026-11-21: **Flashcards migrado** (`juegos/flashcards/index.html`; original de Gemini en `juegos/originales-gemini/flashcards-vocabulario.tsx`). Misma mecánica (voltear, I learned / I didn't learn, contadores, minijuego cada 5 aprendidas: anagrama, ahorcado, letras faltantes, cierto o falso; repaso, pausa, reiniciar), con los colores de Anita. Lee las palabras de `datos/curso.js`: `?kit=1` (grupos de `KIT_BIENVENIDA.practica`) o `?semana=N` (`&grupos=A,B` opcional). Si cambia una palabra en el plan, cambia en el juego. Emoji por palabra: campo `emojis` opcional en cada grupo de palabras. En los minijuegos se usa la primera forma (británico / británica → británico).
+
+- 2026-11-28: **Se adopta el molde de la cinta de Israel (sin copiar su inglés ni su contenido):** un nivel = una cinta de semanas que gira · cada semana = una ciudad · cada casilla = un juego + un banco de palabras · vocabulario cerrado · la escalera va de reconocer a producir (1 Entender · 2 Palabra · 3 Frase · 4 Producción guiada · 5 Producción libre). El plan de Anita se irá metiendo en ese molde **semana por semana, sin meter más de lo que cabe**. El "Combustible" de Israel equivale al **kit de bienvenida** (Anita se queda con su nombre). Sugerencias del Claude de Israel a tomar en cuenta: primero las horas y luego el contenido; semana = core + contraste + reto; conjugación y género/concordancia atraviesan todo el plan; ser/estar, por/para y pretérito/imperfecto son buenos contrastes; los juegos que teclean deben aceptar acentos y ñ (y respuestas sin acento con aviso).
 
 ## 9. Lo que le gusta a Anita (estilo, colores, tono)
 - Títulos en español, explicaciones en inglés, ejemplos en español.
