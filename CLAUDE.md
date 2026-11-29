@@ -100,6 +100,10 @@ El repo de Israel es privado. Si necesito ver cómo resolvió algo, pedírselo a
 - **Mostrar, no mandar a abrir archivos:** Anita no es programadora. Cuando pida ver vocabulario, una semana o la tabla de proyectos, **dibujarla en el chat como tabla**, sin mandarla a abrir archivos y sin cortar lo que estemos haciendo.
 - Ir anotando en este archivo lo que decidamos y lo que le gusta.
 - **Bitácora (`BITACORA.md`):** al empezar cada sesión, leerla. Al terminar, actualizar el proyecto en el que trabajamos ("dónde me quedé" y "siguiente paso") y agregar una línea al *Registro de sesiones*. Los 5 proyectos: (1) plan de estudios oficial, (2) hub + portal, (3) código de los juegos, (4) versiones de los juegos, (5) seguimiento de David.
+- **Cerrar la sesión a tiempo (regla de Israel, 2026-11-28):** cada sesión es para trabajar en un proyecto. Cuando sea buen momento para cortar (se terminó una tarea, se tomó una decisión importante, se cambia de proyecto o el chat ya va muy largo), Claude:
+  1. Escribe el progreso en `BITACORA.md` ("dónde me quedé", "siguiente paso" y una línea en el *Registro de sesiones*), y hace commit + push.
+  2. Le dice a Anita: **"Ya guardé el avance en la bitácora. Te recomiendo seguir en un chat nuevo"**, con una línea de qué pedir ahí (p. ej. "Sigamos con el proyecto 3: …").
+  - **Por qué:** los chats largos gastan más créditos, y así la bitácora siempre queda al día para la siguiente sesión.
 
 ---
 
